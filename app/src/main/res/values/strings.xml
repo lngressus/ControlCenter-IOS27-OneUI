@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IOS27 Control Center</string>
+    <string name="app_description">Liquid Glass settings for Samsung One UI</string>
+    <string name="status_connected">Framework connected</string>
+    <string name="status_disconnected">Framework service unavailable</string>
+    <string name="device_validation_required">DEVICE_VALIDATION_REQUIRED</string>
+</resources>

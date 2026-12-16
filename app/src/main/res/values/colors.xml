@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ios27_primary">#3478F6</color>
+    <color name="ios27_secondary">#8E8E93</color>
+    <color name="ios27_surface">#F2F2F7</color>
+    <color name="ios27_on_surface">#1C1C1E</color>
+    <color name="ios27_surface_dark">#1C1C1E</color>
+    <color name="ios27_on_surface_dark">#F2F2F7</color>
+    <color name="ios27_launcher_background">#171A22</color>
+</resources>

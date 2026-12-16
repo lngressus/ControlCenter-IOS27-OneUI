@@ -1,0 +1,6 @@
+-keep class io.github.ios27cc.module.ModuleEntry { *; }
+-keep class io.github.ios27cc.module.SystemUiHookEngine { *; }
+-keep class **.R
+-keep class io.github.libxposed.service.** { *; }
+-keep class io.github.libxposed.api.** { *; }
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
