@@ -37,7 +37,7 @@ jobs:
 
       - name: Run unit tests and build APKs
         run: |
-          ./gradlew test assembleDebug --no-daemon --stacktrace
+          ./gradlew test assembleDebug --no-daemon --stacktrace --continue
           ./gradlew assembleRelease --no-daemon --stacktrace || echo "Release signing skipped, debug APKs built"
 
       - name: Collect APKs and checksums
